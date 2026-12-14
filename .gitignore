@@ -12,6 +12,7 @@ venv/
 .ruff_cache/
 .idea/
 .vscode/
+.cursor/plans/
 
 # Archives
 *.rar

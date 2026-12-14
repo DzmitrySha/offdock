@@ -21,7 +21,7 @@ Then edit it for your repository:
 | Field | What to replace |
 |-------|-----------------|
 | `app_name` | short application name (for the `{APP_NAME}_OFFLINE_CACHE` env) |
-| `images.base` | shared base (`neuroai-base:cuda12`) |
+| `images.base` | shared base (`myapp-base:cuda12`) |
 | `images.backend` / `images.frontend` | app image tags (`*:latest`) |
 | `debs.packages` | APT packages from `Dockerfile.base` / `Dockerfile` |
 | `debs.extra_repos` | if needed (e.g. Microsoft ODBC) |

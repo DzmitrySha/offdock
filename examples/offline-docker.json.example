@@ -35,7 +35,7 @@
     "frontend_offline": "frontend/Dockerfile.offline"
   },
   "images": {
-    "base": "neuroai-base:cuda12",
+    "base": "myapp-base:cuda12",
     "backend": "myapp-backend:latest",
     "frontend": "myapp-frontend:latest"
   },

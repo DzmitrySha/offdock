@@ -23,7 +23,7 @@ class LoadConfigImagesTest(unittest.TestCase):
                 json.dumps(
                     {
                         "images": {
-                            "base": "neuroai-base:cuda12",
+                            "base": "myapp-base:cuda12",
                             "backend": "test-backend:latest",
                             "frontend": "test-frontend:latest",
                         }
@@ -32,7 +32,7 @@ class LoadConfigImagesTest(unittest.TestCase):
                 encoding="utf-8",
             )
             cfg = load_config(root, config_file=cfg_path)
-            self.assertEqual(cfg.images.base, "neuroai-base:cuda12")
+            self.assertEqual(cfg.images.base, "myapp-base:cuda12")
             self.assertEqual(cfg.images.backend, "test-backend:latest")
             self.assertEqual(cfg.images.frontend, "test-frontend:latest")
 
@@ -45,8 +45,8 @@ class LoadConfigImagesTest(unittest.TestCase):
                 json.dumps(
                     {
                         "images": {
-                            "base_online": "neuroai-base:cuda12",
-                            "base_offline": "neuroai-base:offline",
+                            "base_online": "myapp-base:cuda12",
+                            "base_offline": "myapp-base:offline",
                             "backend_offline": "test-backend:offline",
                             "frontend_offline": "test-frontend:offline",
                         }
@@ -55,7 +55,7 @@ class LoadConfigImagesTest(unittest.TestCase):
                 encoding="utf-8",
             )
             cfg = load_config(root, config_file=cfg_path)
-            self.assertEqual(cfg.images.base, "neuroai-base:cuda12")
+            self.assertEqual(cfg.images.base, "myapp-base:cuda12")
             self.assertEqual(cfg.images.backend, "test-backend:latest")
             self.assertEqual(cfg.images.frontend, "test-frontend:latest")
 

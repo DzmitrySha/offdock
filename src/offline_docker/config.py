@@ -39,7 +39,7 @@ class DockerfilesConfig:
 
 @dataclass
 class ImagesConfig:
-    base: str = "neuroai-base:cuda12"
+    base: str = "myapp-base:cuda12"
     backend: str = "app-backend:latest"
     frontend: str = "app-frontend:latest"
 

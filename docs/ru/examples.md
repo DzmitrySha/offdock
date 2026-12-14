@@ -21,7 +21,7 @@ cp examples/offline-docker.json.example /path/to/your-project/.offline-docker.js
 | Поле | Что заменить |
 |------|----------------|
 | `app_name` | короткое имя приложения (для env `{APP_NAME}_OFFLINE_CACHE`) |
-| `images.base` | shared base (`neuroai-base:cuda12`) |
+| `images.base` | shared base (`myapp-base:cuda12`) |
 | `images.backend` / `images.frontend` | теги app-образов (`*:latest`) |
 | `debs.packages` | APT-пакеты из `Dockerfile.base` / `Dockerfile` |
 | `debs.extra_repos` | при необходимости (напр. Microsoft ODBC) |

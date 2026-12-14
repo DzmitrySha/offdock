@@ -2,8 +2,9 @@
 
 ### Unreleased
 
-- CI: GitLab jobs run on the shared shell runner (system Python 3.6, no pip/uv). Tests use stdlib `unittest`, so no dependencies are installed: the job takes an existing Python 3.11+ or provisions standalone CPython 3.12 via uv. Shallow cloning is disabled (`GIT_STRATEGY: clone`, `GIT_DEPTH: 0`); the Docker `image:` and the uv cache were dropped.
-- Public metadata is neutral: `configure` prompt hints and test fixtures use `example.com`; the corporate email was removed from `pyproject.toml` and the security policy.
+- CI: GitLab job uses stdlib `unittest` only (no pip install on the runner); prefers Python 3.11+ or standalone CPython via uv.
+- Package metadata and docs use neutral example hostnames; vulnerability reports go through GitHub Security Advisories.
+- Examples and defaults use generic image names (`myapp-base:cuda12`).
 
 ### 2.2.3
 

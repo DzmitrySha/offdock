@@ -1,38 +1,25 @@
-# AGENTS.md — offline-docker-cli
+# AGENTS.md — offdock
 
-CLI (`offdock`) для offline-cache, сборки и выката Docker-проектов на машине разработчика / offline VM.
+CLI (`offdock`) for offline Docker cache, build, and deploy on a developer machine or air-gapped host.
 
-## FQDN / контуры
+## Scope
 
-N/A (инструмент; FQDN задаёт целевой `--project`).
+- Not a deployable app service; targets a project via `--project` / `-p` and reads `.offline-docker.json` from that repo.
+- Config for apps lives in the **target** project, not in this repository.
 
-## Стек
+## Stack
 
-Python CLI `offdock`; конфиг берётся из целевого репо (`.offline-docker.json` и т.п.).
+Python CLI `offdock`; optional YAML via `pyyaml`, optional TUI via `textual`.
 
-## Отклонения от шаблонного app
+## Project hooks (target repo contract)
 
-**Не** продуктовый app. Сам не деплоится как сервис. Работает с `--project` / `-p`; конфиг проектов не хранит.
+- `hooks.after_cache` — scripts after `cache` / before offline build.
+- `validate.critical_vendor` — critical vendor paths in cache status.
 
-## GPU
+## Agent rules
 
-N/A.
-
-## Lab infra
-
-Часть lab/offline-контура рядом с `traefik` / apps.
-
-## Связь с каноном
-
-Эталон: `docs/OFFLINE_CI.md` + `.offline-docker.json` в целевом app.  
-Offline-рецепты apps **не** `include` в root `.gitlab-ci.yml` (prod tag-pipeline отдельно).
-
-Проектные хуки: `hooks.after_cache` (скрипты после cache / перед build); проверка — `validate.critical_vendor`.
-
-## Правила агента
-
-1. Русский в ответах.
-2. Не ломать CLI API без major; см. README (breaking 2.x). Entrypoint только `offdock`.
-3. При правках — проверять на реальном `-p` (`..\my-project`).
-4. Версия синхронно в `pyproject.toml` и `src/offline_docker/__init__.py`.
-5. Хуки/vendor — контракт проекта; не «проглатывать» отсутствие скрипта или critical paths.
+1. Russian in user-facing chat when the user writes in Russian.
+2. Do not break CLI API without a major release; entrypoint is `offdock` only.
+3. After code changes, verify against a real `-p <project>` when possible.
+4. Keep version in sync: `pyproject.toml` and `src/offline_docker/__init__.py`.
+5. Do not swallow missing hook scripts or missing critical vendor paths.

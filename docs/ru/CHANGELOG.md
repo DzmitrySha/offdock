@@ -2,8 +2,9 @@
 
 ### Unreleased
 
-- CI: job в GitLab выполняется на общем shell-раннере (системный Python 3.6, без pip/uv). Тесты идут через stdlib `unittest`, ничего не устанавливается: берётся существующий Python 3.11+ или ставится standalone CPython 3.12 через uv. Shallow clone отключён (`GIT_STRATEGY: clone`, `GIT_DEPTH: 0`), `image:` и uv-кэш из `.gitlab-ci.yml` убраны.
-- Публичные метаданные нейтральны: подсказки `configure` и фикстуры тестов используют `example.com`; корпоративный e-mail убран из `pyproject.toml` и политики безопасности.
+- CI: job в GitLab — только stdlib `unittest` (без pip на раннере); приоритет Python 3.11+ или standalone CPython через uv.
+- Метаданные и доки с нейтральными example-хостами; уязвимости — через GitHub Security Advisories.
+- В примерах и дефолтах — нейтральные имена образов (`myapp-base:cuda12`).
 
 ### 2.2.3
 
