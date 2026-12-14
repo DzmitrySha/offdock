@@ -1,11 +1,11 @@
 # Анализ аналогов и позиционирование
 
-Обзор похожих утилит (GitHub, коммерческие продукты) и места `offline-docker-cli` на фоне них.  
+Обзор похожих утилит (GitHub, коммерческие продукты) и места `offdock` на фоне них.  
 Дата обзора: 2026-09-03.
 
 ## Суть продукта
 
-`offline-docker-cli` — универсальная Python CLI для подготовки **portable offline-cache**, валидации, офлайн-сборки Docker-образов, `compose up` и **Trivy**-сканирования.
+`offdock` — универсальная Python CLI для подготовки **portable offline-cache**, валидации, офлайн-сборки Docker-образов, `compose up` и **Trivy**-сканирования.
 
 Ключевой workflow:
 
@@ -78,7 +78,7 @@ BuildKit `RUN --mount=type=cache` для apt/pip/npm — ускоряет пов
 
 ## Сравнительная матрица
 
-| Возможность | offline-docker-cli | Depsilo / NORA / LightMirrors | escrow-proxy | pnpm-airgap / frostmirror | oc-mirror / Buncker |
+| Возможность | offdock | Depsilo / NORA / LightMirrors | escrow-proxy | pnpm-airgap / frostmirror | oc-mirror / Buncker |
 |-------------|--------------------|-------------------------------|--------------|---------------------------|---------------------|
 | Portable папка-кэш | ✅ | частично (export cache) | ✅ archive | ✅ | images / delta |
 | APT + pip + npm + images | ✅ | ✅ (как registry) | косвенно | ❌ один слой | в основном images |

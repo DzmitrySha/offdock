@@ -31,9 +31,9 @@ offdock = "offline_docker.cli:main"
 
 [project.urls]
 Homepage = "https://pypi.org/project/offdock/"
-Repository = "https://github.com/DzmitrySha/offline-docker-cli"
-Issues = "https://github.com/DzmitrySha/offline-docker-cli/issues"
-Changelog = "https://github.com/DzmitrySha/offline-docker-cli/blob/main/CHANGELOG.md"
+Repository = "https://github.com/DzmitrySha/offdock"
+Issues = "https://github.com/DzmitrySha/offdock/issues"
+Changelog = "https://github.com/DzmitrySha/offdock/blob/main/CHANGELOG.md"
 
 [build-system]
 requires = ["setuptools>=77"]

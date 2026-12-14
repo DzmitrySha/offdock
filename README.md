@@ -74,7 +74,7 @@ The `offline-cache/` bundle is transferred to the offline machine manually — t
 ### Option A — without pip (recommended in a corp network)
 
 ```powershell
-# from the offline-docker-cli repository root
+# from the offdock repository root
 .\offdock.cmd discover -p ..\my-project
 ```
 
@@ -92,7 +92,7 @@ offdock configure          # ProGet/Nexus URLs (Enter = offline cache only)
 ### Option C — from source (for development)
 
 ```powershell
-cd offline-docker-cli
+cd offdock
 pip install -e ".[dev]"
 ```
 
@@ -175,7 +175,7 @@ offdock up --help
 
 ## Command examples
 
-Paths are relative: commands run from the `offline-docker-cli` root, and the target project is the sibling directory `my-project`.
+Paths are relative: commands run from the `offdock` repository root, and the target project is the sibling directory `my-project`.
 
 ### Preparation and build
 
@@ -356,7 +356,7 @@ uv run offdock --help
 ## Repository layout
 
 ```
-offline-docker-cli/
+offdock/
 ├── .github/               # issue/PR templates, GitHub Actions
 ├── docs/ru/               # RU versions of README / CONTRIBUTING / SECURITY / CHANGELOG / examples
 ├── examples/              # .offline-docker.json templates

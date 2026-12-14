@@ -1,1 +1,1 @@
-"""Tests for offline-docker-cli."""
+"""Tests for offdock."""

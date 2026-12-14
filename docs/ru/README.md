@@ -74,7 +74,7 @@ flowchart LR
 ### Вариант A — без pip (рекомендуется в corp-сети)
 
 ```powershell
-# из корня репозитория offline-docker-cli
+# из корня репозитория offdock
 .\offdock.cmd discover -p ..\my-project
 ```
 
@@ -92,7 +92,7 @@ offdock configure          # ProGet/Nexus URL (Enter = только offline-cach
 ### Вариант C — из исходников (для разработки)
 
 ```powershell
-cd offline-docker-cli
+cd offdock
 pip install -e ".[dev]"
 ```
 
@@ -175,7 +175,7 @@ offdock up --help
 
 ## Примеры команд
 
-Пути относительны: команды запускаются из корня `offline-docker-cli`, целевой проект — соседний каталог `my-project`.
+Пути относительны: команды запускаются из корня репозитория `offdock`, целевой проект — соседний каталог `my-project`.
 
 ### Подготовка и сборка
 
@@ -356,7 +356,7 @@ uv run offdock --help
 ## Структура репозитория
 
 ```
-offline-docker-cli/
+offdock/
 ├── .github/               # шаблоны issue/PR, GitHub Actions
 ├── docs/ru/               # RU-версии README / CONTRIBUTING / SECURITY / CHANGELOG / examples
 ├── examples/              # шаблоны .offline-docker.json

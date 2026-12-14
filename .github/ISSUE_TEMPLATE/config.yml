@@ -1,8 +1,8 @@
 blank_issues_enabled: false
 contact_links:
   - name: Documentation / Документация
-    url: https://github.com/DzmitrySha/offline-docker-cli#readme
+    url: https://github.com/DzmitrySha/offdock#readme
     about: Installation, commands, target project config, package sources.
   - name: Security issue
-    url: https://github.com/DzmitrySha/offline-docker-cli/security/advisories/new
+    url: https://github.com/DzmitrySha/offdock/security/advisories/new
     about: Report vulnerabilities privately — do not open a public issue.
