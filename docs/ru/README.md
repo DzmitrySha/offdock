@@ -80,6 +80,8 @@ flowchart LR
 
 ### Вариант B — PyPI
 
+Дистрибутив на PyPI — **`offdock`** (с 2.2.3). Старое имя `offline-docker-cli` снято с поддержки: перед обновлением выполните `pip uninstall offline-docker-cli`.
+
 ```powershell
 pip install offdock
 pip install "offdock[yaml]"   # опционально: .offline-docker.yaml

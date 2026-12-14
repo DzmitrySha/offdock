@@ -80,6 +80,8 @@ The `offline-cache/` bundle is transferred to the offline machine manually — t
 
 ### Option B — PyPI
 
+The PyPI distribution is **`offdock`** (since 2.2.3). The legacy name `offline-docker-cli` is deprecated — remove it before upgrading: `pip uninstall offline-docker-cli`.
+
 ```powershell
 pip install offdock
 pip install "offdock[yaml]"   # optional: .offline-docker.yaml
